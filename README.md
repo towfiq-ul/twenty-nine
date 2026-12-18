@@ -20,3 +20,9 @@ Google's badge page) and the QR code (`assets/img/play-qr.svg`) already point to
 `https://play.google.com/store/apps/details?id=com.advancedinventorybd.twentynine`;
 that page only works once the app is published. At launch, update the "coming soon" wording
 in the closing section and the "When can I get it" FAQ answer.
+
+## When online play goes live
+
+Version 1.0 ships without online play, so the landing page shows an "Online, coming later" card and
+the meta and social descriptions say "Wi-Fi or offline". Once the game server is running, change that
+card back to online tables with friends and add online play to the descriptions.
